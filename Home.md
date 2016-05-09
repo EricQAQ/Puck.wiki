@@ -1,1 +1,1 @@
-Welcome to the Puck wiki!
+Puck is a web micro-frame, which aim is quickly developing restful api.
