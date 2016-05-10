@@ -31,6 +31,20 @@
     ```
 2. install puck
 
+    you can use pip to install it:
+
+    ```
+    $ pip install pucks
+    ```
+
+    or you can install from source code:
+
+    ```
+    $ git clone https://github.com/EricQAQ/Puck
+    $ cd Puck
+    $ python setup.py install
+    ```
+
 ## How to use
 
 The tutorial is [here](https://github.com/EricQAQ/Puck/wiki/Quickly-Start)
